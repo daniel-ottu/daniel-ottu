@@ -10,6 +10,14 @@ I am passionate about improving the accuracy, reliability, and quality of AI-gen
 
 My background in accounting and online tutoring strengthens my analytical reasoning, problem-solving, and ability to communicate complex information clearly.
 
+## Featured Portfolios
+
+- [AI Response Evaluation](https://github.com/daniel-ottu/ai-response-evaluation) — Factual accuracy, logical reasoning, preference ranking and instruction following.
+
+- [Writing and Editing](https://github.com/daniel-ottu/writing-and-editing-portfolio) — Analytical writing, proofreading, content development and professional communication.
+
+- [Financial Analysis & Accounting](https://github.com/daniel-ottu/financial--analysis-portfolio) — Financial statement analysis, budgeting, variance analysis and Excel-based financial forecasting.
+  
 ## Core Competencies
 
 ### 🤖 Artificial Intelligence & Data Annotation
